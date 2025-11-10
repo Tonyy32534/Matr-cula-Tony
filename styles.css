@@ -1,0 +1,237 @@
+/* --- Base Styles (Existentes para Matrícula.html) --- */
+/* Fondo y contenedor general */
+body {
+  background-color: #f4f7fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  color: #34495e; /* Color de texto base */
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Tarjeta con sombra */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+h1, h2 {
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* Formulario - Retained for Matrícula.html */
+form {
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  font-weight: 600;
+  color: #34495e;
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid #bdc3c7;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+/* Radio buttons */
+.radio-group {
+  display: flex;
+  gap: 20px;
+  padding: 5px 0;
+}
+
+.radio-group label {
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Botones */
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  flex: 1;
+  transition: background-color 0.2s;
+}
+
+button[type="submit"] {
+  background-color: #27ae60;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background-color: #219653;
+}
+
+#limpiarBtn {
+  background-color: #95a5a6;
+  color: white;
+}
+
+#limpiarBtn:hover {
+  background-color: #7f8c8d;
+}
+
+/* Mensaje de error */
+.error {
+  color: #e74c3c;
+  font-weight: bold;
+  text-align: center;
+  min-height: 24px;
+  margin: 10px 0;
+}
+
+/* Tabla */
+.tabla-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #3498db;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+tbody tr:hover {
+  background-color: #e8f4fc;
+}
+
+/* --- Nuevos Estilos para Index.html (Landing Page) --- */
+
+.landing-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0;
+    text-align: center;
+    /* Fondo degradado suave para un look moderno */
+    background: linear-gradient(135deg, #f4f7fa 0%, #e0e9f2 100%); 
+}
+
+.landing-container {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.main-title {
+    font-size: 2.8em;
+    font-weight: 800;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    color: #6c7a89;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.hero-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    /* Borde verde en la parte superior para destacar la acción */
+    border-top: 5px solid #27ae60; 
+}
+
+.icon-section {
+    font-size: 4em;
+    margin-bottom: 15px;
+    color: #27ae60;
+}
+
+.hero-card h2 {
+    color: #3498db;
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.hero-card p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.cta-button {
+    display: block;
+    width: 80%;
+    margin: 0 auto 20px auto;
+    padding: 15px 25px;
+    /* Color de Matricular (Verde) como principal */
+    background-color: #27ae60; 
+    color: white;
+    text-decoration: none;
+    border-radius: 50px; /* Botón con forma de píldora */
+    font-size: 1.2em;
+    font-weight: 700;
+    transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 10px rgba(39, 174, 96, 0.4);
+}
+
+.cta-button:hover {
+    background-color: #219653;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(39, 174, 96, 0.6);
+}
+
+.notice {
+    font-size: 0.9em;
+    color: #7f8c8d;
+    margin-top: 15px;
+    font-style: normal !important;
+}
+
+footer {
+    margin-top: 30px;
+    color: #aeb6bf;
+    font-size: 0.85em;
+}
